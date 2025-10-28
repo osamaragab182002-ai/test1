@@ -1,0 +1,639 @@
+.home {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url(../imgs/bg.jpg);
+    background-size: cover;
+    background-position: center center;
+}
+
+.hit {
+    height: 100vh;
+}
+
+.home-contant h1 {
+    font-size: 50px;
+    font-weight: 800;
+    line-height: 55px;
+}
+.home-contant span {
+    font-size: 60px;
+    font-weight: 200;
+    line-height: 72px;
+    font-style: normal;
+}
+.home-contant span::after {
+    content: "";
+    animation: header-animation 6s infinite;
+}
+@keyframes header-animation {
+    0% {
+        content: "|";
+    }
+
+    1% {
+        content: "L|";
+    }
+
+    2% {
+        content: "La|";
+    }
+
+    3% {
+        content: "Lar|";
+    }
+
+    4% {
+        content: "Larr|";
+    }
+
+    5% {
+        content: "Larry|";
+    }
+
+    6% {
+        content: "Larry|";
+    }
+
+    7% {
+        content: "Larry D|";
+    }
+
+    8% {
+        content: "Larry Da|";
+    }
+
+    9% {
+        content: "Larry Dan|";
+    }
+
+    10% {
+        content: "Larry Dani|";
+    }
+
+    11% {
+        content: "Larry Danie|";
+    }
+
+    12% {
+        content: "Larry Daniel|";
+    }
+
+    15% {
+        content: "Larry Daniels|";
+    }
+
+    18% {
+        content: "Larry Daniels|";
+    }
+
+    19% {
+        content: "Larry Daniel|";
+    }
+
+    20% {
+        content: "Larry Danie|";
+    }
+
+    21% {
+        content: "Larry Dani|";
+    }
+
+    22% {
+        content: "Larry Dan|";
+    }
+
+    23% {
+        content: "Larry Da|";
+    }
+
+    24% {
+        content: "Larry D|";
+    }
+
+    25% {
+        content: "Larry |";
+    }
+
+    26% {
+        content: "Larry|";
+    }
+
+    27% {
+        content: "Larr|";
+    }
+
+    28% {
+        content: "Lar|";
+    }
+
+    29% {
+        content: "La|";
+    }
+
+    30% {
+        content: "L|";
+    }
+
+    31% {
+        content: "De|";
+    }
+
+    32% {
+        content: "Dev|";
+    }
+
+    34% {
+        content: "Deve|";
+    }
+
+    36% {
+        content: "Devel|";
+    }
+
+    38% {
+        content: "Develo|";
+    }
+
+    40% {
+        content: "Develop|";
+    }
+
+    42% {
+        content: "Develope|";
+    }
+
+    45% {
+        content: "Developer|";
+    }
+
+    49% {
+        content: "Developer|";
+    }
+
+    50% {
+        content: "Develope|";
+    }
+
+    52% {
+        content: "Develop|";
+    }
+
+    54% {
+        content: "Develo|";
+    }
+
+    56% {
+        content: "Devel|";
+    }
+
+    58% {
+        content: "Deve|";
+    }
+
+    60% {
+        content: "Deve|";
+    }
+
+    62% {
+        content: "Dev|";
+    }
+
+    64% {
+        content: "De|";
+    }
+
+    66% {
+        content: "D|";
+    }
+
+    68% {
+        content: "De|";
+    }
+
+    70% {
+        content: "Des|";
+    }
+
+    72% {
+        content: "Desi|";
+    }
+
+    74% {
+        content: "Desig|";
+    }
+
+    76% {
+        content: "Design|";
+    }
+
+    79% {
+        content: "Designe|";
+    }
+
+    83% {
+        content: "Designer|";
+    }
+
+    87% {
+        content: "Designer|";
+    }
+
+    89% {
+        content: "Designe|";
+    }
+
+    90% {
+        content: "Design|";
+    }
+
+    92% {
+        content: "Desig|";
+    }
+
+    94% {
+        content: "Desi|";
+    }
+
+    96% {
+        content: "Des|";
+    }
+
+    98% {
+        content: "De|";
+    }
+
+    100% {
+        content: "D|";
+    }
+}
+
+.icon-contant {
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    margin: 0 10px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* about */
+.about {
+    margin: 100px 0;
+}
+
+.about-contant h1 {
+    font-weight: 800;
+    font-size: 30px;
+    font-style: normal;
+    line-height: 33px;
+    color: rgba(52, 52, 52);
+}
+
+.one {
+    font-weight: 400;
+    font-size: 14px;
+    font-style: normal;
+    line-height: 20px;
+    color: rgba(153, 153, 153);
+    letter-spacing: 1.5px;
+}
+
+.one-1 {
+    font-weight: 400;
+    font-size: 15px;
+    font-style: normal;
+    line-height: 24px;
+    color: rgba(116, 129, 130);
+    letter-spacing: 1.5px;
+}
+
+.one-2 {
+    font-weight: 700;
+    font-size: 15px;
+    font-style: normal;
+    line-height: 24px;
+    color: rgba(116, 129, 130);
+    letter-spacing: 1.5px;
+}
+
+.progress-bar {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+.progress {
+    height: 25px;
+}
+
+.o {
+    width: 95%;
+}
+
+.n {
+    width: 80%;
+}
+
+.e {
+    width: 90%;
+}
+
+.about-img::after {
+    content: '';
+    position: absolute;
+    width: 80%;
+    height: 80%;
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    left: 20px;
+    bottom: -30px;
+    z-index: -5;
+}
+
+.hero-img {
+    width: 95%;
+}
+
+/* about */
+/* servi */
+.services {
+    background-color: rgb(247, 247, 247);
+    padding: 90px 0;
+}
+
+.icon-circle {
+    padding: 20px 0;
+    background-color: rgb(244, 244, 244);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+    transition: all 1s;
+}
+
+.zeft::after {
+    content: '';
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 20px;
+    left: 43%;
+    right: 43%;
+    bottom: -10px;
+    z-index: -2;
+}
+
+.zeft {
+    z-index: 3;
+}
+
+.zoro:hover .icon-circle {
+    background-color: black;
+}
+
+.zoro:hover i {
+    color: white;
+}
+
+.zoro h3 {
+    font-weight: 800;
+    font-size: 18px;
+    font-style: normal;
+    line-height: 20px;
+    color: rgba(52, 52, 52);
+    letter-spacing: 1.5px;
+    margin: 8px 0;
+}
+
+.zoro p {
+    font-weight: 400;
+    font-size: 14px;
+    font-style: normal;
+    line-height: 22px;
+    color: rgba(116, 129, 130);
+    letter-spacing: 1.5px;
+    margin: 8px 0;
+}
+
+/* serv */
+/* test */
+.test {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    overflow: hidden;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.carousel-indicators {
+    bottom: -60px;
+}
+
+.testimonials {
+    background-color: rgb(247, 247, 247);
+    padding-bottom: 130px;
+    padding-top: 80px;
+}
+
+.carousel-indicators [data-bs-target] {
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+    background-color: rgb(134, 151, 145);
+}
+
+.zet::after {
+    content: '';
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 20px;
+    left: 40%;
+    right: 40%;
+    bottom: -10px;
+    z-index: -2;
+}
+
+.zet {
+    z-index: 3;
+}
+
+/* test */
+/* our team */
+.luffy {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    bottom: 5px;
+    right: 5px;
+    background-color: rgba(255, 255, 255, 0.842);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    opacity: 0;
+    transition: all .5s;
+}
+
+.gymb:hover .luffy {
+    opacity: 1;
+}
+
+.shoper {
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 0 5px;
+    border: 1px solid black;
+}
+
+.shoper:hover {
+    background-color: white;
+    color: black;
+}
+
+/* our team */
+/* contact */
+.contact-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgb(244, 244, 244);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .5s;
+}
+
+.form-control:focus {
+    box-shadow: none;
+}
+
+.form-control {
+    background-color: rgb(244, 244, 244);
+
+}
+
+.team:hover .contact-icon {
+    background-color: black;
+}
+
+.team:hover .contact-icon {
+    color: white;
+}
+
+.iteam::after {
+    content: '';
+    background-image: url(../imgs/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    top: 20px;
+    left: 42%;
+    right: 42%;
+    bottom: -10px;
+    z-index: -10;
+}
+
+/* contact */
+.colr {
+    color: rgb(74, 117, 130);
+}
+
+/*  */
+.laayer {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.95);
+    position: absolute;
+    text-align: center;
+    inset: 5px;
+    opacity: 0;
+    transition: 0.5s;
+    transform: rotateY(180deg) scale(0.5, 0.5);
+}
+
+.icons {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 5px;
+    transition: all .5s;
+    border: 1px solid black;
+}
+
+.icons:hover {
+    background-color: white;
+    color: black;
+}
+
+.content-our:hover .laayer {
+    opacity: 1;
+    margin: 20px;
+    transform: rotateY(0deg) scale(1.1);
+}
+
+.img-team img {
+    width: 100%;
+    transition: all 0.4s ease 0s;
+}
+.img-team:hover img {
+    transform: scale(1.2);
+}
+.caption {
+    background-color: #5c5c5c;
+
+}
+.nav-link {
+    position: relative;
+}
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link {
+    color: black;
+    background-color: transparent;
+}
+.nav-link{
+    color: black;
+}
+.nav-link:focus, .nav-link:hover{
+    color: black;
+}
+@media screen and (min-width : 990px) {
+    .nav-link::before {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        width: 0;
+        height: 2px;
+        background-color: black;
+        visibility: hidden;
+        transition: .3s ease-in-out;
+
+    }
+
+
+    .nav-link.active::before {
+        width: 70%;
+        visibility: visible;
+    }
+}
